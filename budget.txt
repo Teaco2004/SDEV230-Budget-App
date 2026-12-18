@@ -1,0 +1,4 @@
+"Sample month" 200000 3
+Needs "Rent" 85000
+Wants "Game subscription" 1500
+Savings "Emergency fund" 30000
